@@ -4,7 +4,7 @@ RUN apk add --no-cache curl
 
 WORKDIR /usr/home/
 
-RUN npm install -g pnpm
+RUN npm install -g pnpm@9
 
 COPY package*.json .
 
